@@ -124,14 +124,15 @@ border: none;
     background-color: black;
     align-items: center;
        justify-content: center;
-    width: 1300;
-height: 1689;
+    width: 80%;
+
 angle: 0 deg;
 opacity: 1;
 top: 239.44px;
 left: 50px;
-padding: 70px;
+    padding: 70px;
 border-radius: 32px;
+    margin-top: 40px;
 
 }
 .btn2 {
@@ -167,13 +168,12 @@ border:none;
     background-color: #191919;
     flex-direction: column;
        justify-content: space-between;
-    width: 1300;
-height: 545;
+    width: 100%;
 angle: 0 deg;
 opacity: 1;
 top: -0.44px;
 border-radius: 32px;
-
+   align-items: center;
 }
 .txt3 {
     display: flex;
@@ -310,8 +310,8 @@ left: 40px;
     display: flex;
     background-color: #191919;
     padding:20px;
-      width: 522;
-height: 82;
+    width: 483px;
+    height: 82px;
 angle: 0 deg;
 opacity: 1;
 top: 0.13px;
@@ -322,8 +322,8 @@ outline: none;
 .e {
     display: flex;
     background-color: rgba(17, 141, 168, 1);
-   width: 87;
-height: 48;
+   height: 36px;
+   width: 83px;
 angle: 0 deg;
 opacity: 1;
 top: 204.13px;
@@ -333,8 +333,6 @@ padding: 9px 19px;
 }
 .for {
     display: flex;
-    width: 522;
-height: 252;
 angle: 0 deg;
 opacity: 1;
 padding-top: 59.88px;
@@ -394,6 +392,7 @@ padding: 9px;
 .qaz {
     flex-direction: column;
     padding: 60px
+    width: 40%;
 }
 .qweqwq {
     display: flex;
@@ -421,4 +420,8 @@ outline: none;
     background-color: #191919;
     flex-direction: column;
     padding: 70px;
+}
+.butt0n {
+    display: flex;
+    width: 60%;
 }
