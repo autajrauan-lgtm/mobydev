@@ -333,15 +333,15 @@ padding: 9px 19px;
 }
 .for {
     display: flex;
-angle: 0 deg;
-opacity: 1;
-padding-top: 59.88px;
-padding-left:60px
-justify-content: right;
-flex-direction: column;
-padding-right: 60px;
-border: none;
-outline: none;
+    angle: 0 deg;
+    opacity: 1;
+    padding-top: 59.88px;
+    padding-left:60px
+    justify-content: right;
+    flex-direction: column;
+    padding-right: 60px;
+    border: none;
+    outline: none;
 }
 .eighth {
    width: 1400;
@@ -408,12 +408,17 @@ padding: 9px;
     border: none;
 }
 .r {
+    display:flex;
+    height: 36px;
+    width: 503px;
     border: none;
-outline: none;
+    outline: none;
 }
 .e {
+    display:flex;
+    padding-bottom: 20px;
     border: none;
-outline: none;
+    outline: none;
 }
 .cosmo {
     display: flex;
@@ -424,4 +429,13 @@ outline: none;
 .butt0n {
     display: flex;
     width: 60%;
+}
+.txt10{
+    display: flex;
+    margin-left:30px;
+}
+.txt9 {
+    display:flex;
+    margin-left: 30px;
+    margin-top: 20px;
 }
